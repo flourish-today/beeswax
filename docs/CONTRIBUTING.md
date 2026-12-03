@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in contributing to Beeswax! ♡
+Thanks for your interest in contributing to Beeswax ♡
 
 ## Reporting a bug
 

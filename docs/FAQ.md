@@ -1,58 +1,89 @@
-# FAQ
+<img src="images/banner-faq.webp" alt="FAQ" />
 
-## Does Beeswax work on my phone?
+<details>
+<summary>Does Beeswax work on my phone?</summary>
 
-Beeswax supports Android 13 and newer. It has been tested on GrapheneOS, the stock Pixel OS, on Android 17 and the Xiaomi HyperOS on Android 16.
+Beeswax supports Android 13 and newer and uses standard Android APIs.
 
-## Do I need a computer or a factory reset?
+</details>
 
-You need ADB once, during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux. Android only lets Beeswax manage a phone with no accounts, no other user profiles and no Private Spaces, so you'll remove those first. A factory reset always works if that's easier than removing the accounts and profiles.
+<details>
+<summary>Do I need a computer or a factory reset?</summary>
 
-## How do I allow or block an app later?
+You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux.
 
-Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way. Think twice about an app marked "Detected as a browser".
+</details>
 
-## What if I forget my lock code?
+<details>
+<summary>How do I allow or block an app later?</summary>
 
-To prevent losing access while preserving a strong lock, Beeswax offers Lost code recovery. Turn it on in More settings while you still have your code. If you lose the code, tap Lost code to start the wait. When it ends, you can open the list without the code and set a new one.
+Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
+
+</details>
+
+<details>
+<summary>What if I forget my lock code?</summary>
+
+To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
 
 Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
 
-## What doesn't work with Beeswax?
+</details>
+
+<details>
+<summary>What doesn't work with Beeswax?</summary>
 
 - You can't use Private Spaces.
-- Create other users through Beeswax, rather than Android Settings.
-- Links that would open in a browser don't open while Beeswax is locked, unless you've allowed a browser.
-- Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this and it's recommended against by Android.
+- Links that would open in a browser don't open if you've blocked all browsers.
+- Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
 
-## How do I remove Beeswax?
+</details>
 
-Enter your lock code, tap Unlock, then tap Deactivate and confirm. Then you can uninstall it.
+<details>
+<summary>How do I remove Beeswax?</summary>
 
-## Was Beeswax built with AI?
+Enter your lock code, tap Unlock, then tap Deactivate and confirm.
 
-Yes. This app was developed with Opus 5.5. Its code was reviewed with Opus 5.5 and all issues were fixed or found inconsequential. More reviews are welcome.
+</details>
 
-## Is Beeswax secure?
+<details>
+<summary>Was Beeswax built with AI?</summary>
 
-Beeswax uses the intended way to restrict devices on Android. It's tiny, requests one permission, and only does what it says. See more info in [Privacy and security](PRIVACY.md).
+Yes. Beeswax was developed with frontier AI like Claude Opus 5.5 and GPT 6.2 Sol. It has been reviewed multiple times and all issues have been fixed or found inconsequential. Every release has its full functionality tested on real phones.
 
-You can verify you got the real Beeswax APK using the [SHA256 Signing Certificate](PRIVACY.md#verifying-a-release), and verify that its source code matches the released APK through [reproducible builds](PRIVACY.md#reproducible-builds).
+</details>
 
-## Is Beeswax privacy respecting?
+<details>
+<summary>Is Beeswax secure?</summary>
 
-Yes. There's no telemetry, one permission, and no network access.
+Yes. Beeswax uses the intended way to restrict devices on Android. It's tiny and only does what it says. See more info in [Privacy and security](PRIVACY.md).
 
-## What are the risks?
+</details>
 
-One risk with Beeswax, and device-owner apps in general, is the amount of trust you have to put in them. Device-owner apps are given a huge amount of permissions by Android. Beeswax uses only the few listed in [Privacy and security](PRIVACY.md#device-management-apis-used), and they can be undone. There's no prompt for them like the notification permission in regular apps. See [Risks to using Beeswax](PRIVACY.md#risks-to-using-beeswax) for more.
+<details>
+<summary>Is Beeswax privacy respecting?</summary>
 
-## Will I always need ADB to activate Beeswax?
+Yes. There's absolutely no telemetry and no network access.
 
-In the future, depending on GrapheneOS, Beeswax may be updated so you can install it and make it the device owner without ADB, through QR code provisioning during initial device setup ([issue](https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35) / [earlier attempt, closed](https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/40)). You can add reactions to the issue to show support, but please only comment if you have something meaningful to add.
+</details>
 
-If GrapheneOS adds support for QR code provisioning, it will likely be added and then work on other Android devices.
+<details>
+<summary>What are the risks?</summary>
 
-## What if I have an iPhone or iPad?
+One risk with Beeswax, and device-owner apps in general, is the amount of trust you have to put in them. Device-owner apps are given a huge number of abilities by Android. Beeswax uses only the few listed in [Privacy and security](PRIVACY.md#device-management-apis-used), and they are undone cleanly if you deactivate it. There's no prompt for them, unlike certain permissions in regular apps.
+
+</details>
+
+<details>
+<summary>Will I always need ADB to activate Beeswax?</summary>
+
+In the future, depending on GrapheneOS, Beeswax will be updated so you can install it and make it the device owner without ADB, through QR code provisioning during initial device setup ([issue](https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35) / [pull request](https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51)). You can add reactions to the issue to show support, but please only comment if you have something meaningful to add.
+
+</details>
+
+<details>
+<summary>What if I have an iPhone or iPad?</summary>
 
 You should use Apple Configurator ([guide1](https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/) / [guide2](https://stopa.io/post/297)) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+
+</details>
